@@ -148,7 +148,7 @@ export default function TestimonialsSection() {
                                                     marginBottom: 24
                                                 }}
                                             >
-                                                "{t.quote}"
+                                                &quot;{t.quote}&quot;
                                             </Paragraph>
                                         </blockquote>
                                     </div>

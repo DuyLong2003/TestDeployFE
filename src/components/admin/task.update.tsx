@@ -17,7 +17,7 @@ export default function TaskUpdate({ open, setOpen, data, onUpdate }: any) {
         } else {
             form.resetFields();
         }
-    }, [data]);
+    }, [data, form]);
 
     return (
         <Modal

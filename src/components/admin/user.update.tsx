@@ -15,6 +15,7 @@ interface IProps {
     setIsUpdateModalOpen: (v: boolean) => void;
     dataUpdate: any;
     setDataUpdate: any;
+    refreshTable: () => void;
 }
 
 const UserUpdate = (props: IProps) => {
@@ -39,7 +40,7 @@ const UserUpdate = (props: IProps) => {
                 address: dataUpdate.address
             })
         }
-    }, [dataUpdate])
+    }, [dataUpdate, form])
 
     const handleCloseUpdateModal = () => {
         form.resetFields()
@@ -151,6 +152,7 @@ const UserUpdate = (props: IProps) => {
                             <input type="file" accept="image/*" onChange={handleFileChange} />
                             {preview && (
                                 <div style={{ marginTop: 8 }}>
+                                    {/* eslint-disable-next-line @next/next/no-img-element */}
                                     <img src={preview} alt="preview" style={{ width: 80, height: 80, objectFit: 'cover', borderRadius: 8 }} />
                                 </div>
                             )}
